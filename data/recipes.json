@@ -1,0 +1,712 @@
+[
+  {
+    "id": "spaghetti-carbonara",
+    "title": "Spaghetti Carbonara",
+    "cuisine": "Italian",
+    "prepTime": "10 min",
+    "cookTime": "20 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/spaghetti-carbonara/400/300",
+    "ingredients": [
+      "400g spaghetti",
+      "200g guanciale, diced",
+      "4 large egg yolks",
+      "2 whole eggs",
+      "100g Pecorino Romano, finely grated",
+      "Freshly ground black pepper"
+    ],
+    "steps": [
+      "Bring a large pot of salted water to a boil and cook spaghetti until al dente.",
+      "While pasta cooks, fry guanciale in a dry skillet over medium heat until golden and crispy, about 8 minutes.",
+      "Whisk egg yolks, whole eggs, and Pecorino together in a bowl. Season generously with black pepper.",
+      "Drain pasta, reserving 1 cup of pasta water. Add hot pasta to the guanciale skillet off the heat.",
+      "Pour the egg mixture over the pasta and toss vigorously, adding pasta water a splash at a time until creamy.",
+      "Serve immediately with extra Pecorino and black pepper."
+    ],
+    "nutrition": { "calories": 580, "protein": "25g", "carbs": "65g", "fat": "22g" }
+  },
+  {
+    "id": "doro-wot",
+    "title": "Doro Wot",
+    "cuisine": "Ethiopian",
+    "prepTime": "30 min",
+    "cookTime": "90 min",
+    "servings": 6,
+    "image": "https://picsum.photos/seed/doro-wot/400/300",
+    "ingredients": [
+      "1 whole chicken, cut into pieces",
+      "4 large onions, finely diced",
+      "3 tbsp berbere spice",
+      "4 tbsp niter kibbeh (spiced butter)",
+      "4 hard-boiled eggs",
+      "3 cloves garlic, minced",
+      "1 tbsp ginger, grated",
+      "Juice of 1 lemon",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Dry-cook the diced onions in a heavy pot over medium heat for 20 minutes, stirring frequently until deeply golden.",
+      "Add the niter kibbeh, garlic, and ginger. Cook for 5 minutes until fragrant.",
+      "Stir in the berbere spice and cook for 2 minutes, then add 1 cup of water. Simmer for 15 minutes.",
+      "Marinate the chicken pieces with lemon juice and salt, then add them to the pot. Cover and simmer for 45 minutes.",
+      "Score the hard-boiled eggs and nestle them into the sauce for the last 15 minutes of cooking.",
+      "Serve with injera flatbread."
+    ],
+    "nutrition": { "calories": 420, "protein": "35g", "carbs": "12g", "fat": "26g" }
+  },
+  {
+    "id": "pad-thai",
+    "title": "Pad Thai",
+    "cuisine": "Thai",
+    "prepTime": "20 min",
+    "cookTime": "10 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/pad-thai/400/300",
+    "ingredients": [
+      "250g flat rice noodles",
+      "200g shrimp, peeled and deveined",
+      "2 eggs",
+      "3 tbsp tamarind paste",
+      "2 tbsp fish sauce",
+      "1 tbsp palm sugar",
+      "100g bean sprouts",
+      "4 green onions, sliced",
+      "50g roasted peanuts, crushed",
+      "1 lime, cut into wedges"
+    ],
+    "steps": [
+      "Soak rice noodles in warm water for 20 minutes until pliable, then drain.",
+      "Mix tamarind paste, fish sauce, and palm sugar in a small bowl to make the sauce.",
+      "Heat oil in a wok over high heat. Cook shrimp for 2 minutes, then push to the side. Scramble eggs in the wok.",
+      "Add noodles and sauce. Toss everything together for 2 minutes until noodles are coated.",
+      "Add bean sprouts and green onions, toss for 30 seconds.",
+      "Serve topped with crushed peanuts and lime wedges."
+    ],
+    "nutrition": { "calories": 450, "protein": "22g", "carbs": "55g", "fat": "16g" }
+  },
+  {
+    "id": "tacos-al-pastor",
+    "title": "Tacos al Pastor",
+    "cuisine": "Mexican",
+    "prepTime": "25 min",
+    "cookTime": "15 min",
+    "servings": 6,
+    "image": "https://picsum.photos/seed/tacos-al-pastor/400/300",
+    "ingredients": [
+      "800g pork shoulder, thinly sliced",
+      "3 dried guajillo chiles",
+      "2 chipotle peppers in adobo",
+      "1 cup pineapple, diced",
+      "1 small onion, diced",
+      "Fresh cilantro",
+      "12 small corn tortillas",
+      "2 cloves garlic",
+      "1 tsp cumin",
+      "Juice of 2 limes"
+    ],
+    "steps": [
+      "Rehydrate guajillo chiles in hot water for 15 minutes. Blend with chipotle, garlic, cumin, and lime juice to make the adobo marinade.",
+      "Coat pork slices in the marinade and let rest for at least 20 minutes.",
+      "Cook pork in a hot cast-iron skillet until charred on the edges, about 3 minutes per side.",
+      "Warm tortillas on a dry skillet. Chop the cooked pork into small pieces.",
+      "Assemble tacos with pork, diced pineapple, onion, and cilantro. Squeeze lime over the top."
+    ],
+    "nutrition": { "calories": 380, "protein": "28g", "carbs": "35g", "fat": "14g" }
+  },
+  {
+    "id": "tonkotsu-ramen",
+    "title": "Tonkotsu Ramen",
+    "cuisine": "Japanese",
+    "prepTime": "30 min",
+    "cookTime": "180 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/tonkotsu-ramen/400/300",
+    "ingredients": [
+      "1kg pork bones",
+      "4 portions fresh ramen noodles",
+      "200g chashu pork belly",
+      "4 soft-boiled eggs, marinated in soy",
+      "4 sheets nori",
+      "4 green onions, sliced",
+      "2 cloves garlic, minced",
+      "1 tbsp ginger, sliced",
+      "2 tbsp white miso paste",
+      "Sesame oil"
+    ],
+    "steps": [
+      "Blanch pork bones in boiling water for 10 minutes, then drain and rinse to remove impurities.",
+      "Return bones to the pot with fresh water, garlic, and ginger. Boil vigorously for 3 hours, adding water as needed, until broth is milky white.",
+      "Strain the broth and whisk in miso paste. Season with salt to taste.",
+      "Cook ramen noodles according to package directions. Slice chashu pork.",
+      "Divide noodles into bowls, ladle in hot broth, and top with chashu, marinated egg, nori, green onions, and a drizzle of sesame oil."
+    ],
+    "nutrition": { "calories": 650, "protein": "38g", "carbs": "58g", "fat": "28g" }
+  },
+  {
+    "id": "butter-chicken",
+    "title": "Butter Chicken",
+    "cuisine": "Indian",
+    "prepTime": "20 min",
+    "cookTime": "40 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/butter-chicken/400/300",
+    "ingredients": [
+      "600g chicken thighs, cubed",
+      "1 cup plain yogurt",
+      "2 tbsp garam masala",
+      "1 can (400ml) crushed tomatoes",
+      "3 tbsp butter",
+      "1 cup heavy cream",
+      "1 onion, finely diced",
+      "3 cloves garlic, minced",
+      "1 tbsp ginger, grated",
+      "1 tsp turmeric"
+    ],
+    "steps": [
+      "Marinate chicken in yogurt, half the garam masala, and turmeric for at least 20 minutes.",
+      "Melt butter in a heavy pan. Cook onion, garlic, and ginger until softened, about 5 minutes.",
+      "Add remaining garam masala and cook for 1 minute. Pour in crushed tomatoes and simmer for 15 minutes.",
+      "Add the marinated chicken and cook for 15 minutes until cooked through.",
+      "Stir in heavy cream, simmer for 5 more minutes. Serve with basmati rice or naan."
+    ],
+    "nutrition": { "calories": 520, "protein": "32g", "carbs": "18g", "fat": "36g" }
+  },
+  {
+    "id": "coq-au-vin",
+    "title": "Coq au Vin",
+    "cuisine": "French",
+    "prepTime": "25 min",
+    "cookTime": "90 min",
+    "servings": 6,
+    "image": "https://picsum.photos/seed/coq-au-vin/400/300",
+    "ingredients": [
+      "1 whole chicken, cut into 8 pieces",
+      "750ml red Burgundy wine",
+      "200g lardons",
+      "250g button mushrooms",
+      "12 pearl onions, peeled",
+      "3 cloves garlic, crushed",
+      "2 tbsp tomato paste",
+      "2 tbsp flour",
+      "Fresh thyme and bay leaves",
+      "2 tbsp butter"
+    ],
+    "steps": [
+      "Season chicken and brown in butter over high heat. Remove and set aside.",
+      "In the same pot, cook lardons until crispy. Add pearl onions and mushrooms, cook 5 minutes.",
+      "Stir in garlic, tomato paste, and flour. Cook for 2 minutes.",
+      "Pour in the wine, scraping up browned bits. Add thyme and bay leaves.",
+      "Return chicken to the pot, cover, and braise in a 325F oven for 1 hour.",
+      "Remove lid, simmer on stovetop for 15 minutes to reduce the sauce. Serve with crusty bread."
+    ],
+    "nutrition": { "calories": 490, "protein": "34g", "carbs": "15g", "fat": "24g" }
+  },
+  {
+    "id": "smash-burger",
+    "title": "Classic Smash Burger",
+    "cuisine": "American",
+    "prepTime": "10 min",
+    "cookTime": "8 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/smash-burger/400/300",
+    "ingredients": [
+      "600g ground beef (80/20)",
+      "4 brioche buns",
+      "4 slices American cheese",
+      "1 onion, thinly sliced",
+      "Pickles",
+      "Ketchup and mustard",
+      "Salt and pepper",
+      "Butter for buns"
+    ],
+    "steps": [
+      "Divide beef into 8 equal balls (about 75g each). Season generously with salt and pepper.",
+      "Heat a cast-iron skillet or flat griddle to very high heat.",
+      "Place a beef ball on the griddle and immediately smash flat with a sturdy spatula. Cook for 2 minutes until edges are crispy.",
+      "Flip, add cheese to half the patties, and cook 1 more minute.",
+      "Butter and toast the brioche buns on the griddle.",
+      "Stack two patties per bun with onion, pickles, ketchup, and mustard."
+    ],
+    "nutrition": { "calories": 620, "protein": "35g", "carbs": "38g", "fat": "35g" }
+  },
+  {
+    "id": "margherita-pizza",
+    "title": "Margherita Pizza",
+    "cuisine": "Italian",
+    "prepTime": "120 min",
+    "cookTime": "12 min",
+    "servings": 2,
+    "image": "https://picsum.photos/seed/margherita-pizza/400/300",
+    "ingredients": [
+      "300g tipo 00 flour",
+      "180ml warm water",
+      "7g instant yeast",
+      "1 tsp salt",
+      "200g San Marzano tomatoes, crushed",
+      "200g fresh mozzarella",
+      "Fresh basil leaves",
+      "Extra virgin olive oil"
+    ],
+    "steps": [
+      "Mix flour, yeast, salt, and warm water. Knead for 10 minutes until smooth and elastic. Cover and let rise for 90 minutes.",
+      "Preheat oven to its highest setting (ideally 500F+) with a pizza stone or inverted baking sheet inside.",
+      "Divide dough in half. Stretch each piece into a thin round on a floured surface.",
+      "Spread crushed tomatoes, tear mozzarella over the top, and drizzle with olive oil.",
+      "Slide onto the hot stone and bake for 10-12 minutes until the crust is blistered and cheese is bubbly.",
+      "Top with fresh basil leaves and another drizzle of olive oil before serving."
+    ],
+    "nutrition": { "calories": 480, "protein": "20g", "carbs": "62g", "fat": "16g" }
+  },
+  {
+    "id": "green-curry",
+    "title": "Thai Green Curry",
+    "cuisine": "Thai",
+    "prepTime": "15 min",
+    "cookTime": "25 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/green-curry/400/300",
+    "ingredients": [
+      "400g chicken breast, sliced",
+      "400ml coconut milk",
+      "3 tbsp green curry paste",
+      "1 cup Thai eggplant, quartered",
+      "1 cup bamboo shoots",
+      "Handful of Thai basil",
+      "2 tbsp fish sauce",
+      "1 tbsp palm sugar",
+      "4 kaffir lime leaves",
+      "2 red chiles, sliced"
+    ],
+    "steps": [
+      "Heat a splash of coconut cream (the thick part) in a wok. Fry the green curry paste for 2 minutes until fragrant.",
+      "Add chicken and cook for 3 minutes, stirring to coat in the paste.",
+      "Pour in the remaining coconut milk, fish sauce, palm sugar, and kaffir lime leaves. Bring to a simmer.",
+      "Add eggplant and bamboo shoots. Simmer for 15 minutes until vegetables are tender.",
+      "Stir in Thai basil and sliced chiles. Serve over jasmine rice."
+    ],
+    "nutrition": { "calories": 410, "protein": "28g", "carbs": "14g", "fat": "28g" }
+  },
+  {
+    "id": "enchiladas-verdes",
+    "title": "Enchiladas Verdes",
+    "cuisine": "Mexican",
+    "prepTime": "20 min",
+    "cookTime": "30 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/enchiladas-verdes/400/300",
+    "ingredients": [
+      "12 corn tortillas",
+      "500g tomatillos, husked",
+      "2 serrano peppers",
+      "1 small onion, quartered",
+      "3 cloves garlic",
+      "1 cup fresh cilantro",
+      "400g shredded cooked chicken",
+      "200g queso fresco, crumbled",
+      "1 cup Mexican crema",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Broil tomatillos, serrano peppers, onion, and garlic until charred on all sides, about 8 minutes.",
+      "Blend charred vegetables with cilantro and salt until smooth to make the salsa verde.",
+      "Warm tortillas briefly in oil to make them pliable. Fill each with shredded chicken and roll up.",
+      "Place enchiladas seam-side down in a baking dish. Pour salsa verde over the top.",
+      "Bake at 375F for 20 minutes. Top with crema and crumbled queso fresco before serving."
+    ],
+    "nutrition": { "calories": 440, "protein": "30g", "carbs": "42g", "fat": "18g" }
+  },
+  {
+    "id": "miso-glazed-salmon",
+    "title": "Miso-Glazed Salmon",
+    "cuisine": "Japanese",
+    "prepTime": "10 min",
+    "cookTime": "15 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/miso-glazed-salmon/400/300",
+    "ingredients": [
+      "4 salmon fillets (180g each)",
+      "3 tbsp white miso paste",
+      "2 tbsp mirin",
+      "1 tbsp sake",
+      "1 tbsp soy sauce",
+      "1 tbsp sugar",
+      "Sesame seeds",
+      "Steamed rice for serving"
+    ],
+    "steps": [
+      "Mix miso paste, mirin, sake, soy sauce, and sugar until smooth.",
+      "Coat salmon fillets with the miso glaze and marinate for at least 30 minutes (or overnight for best results).",
+      "Preheat broiler. Place salmon on a lined baking sheet and broil for 8-10 minutes until the glaze is caramelized and fish flakes easily.",
+      "Sprinkle with sesame seeds and serve with steamed rice and pickled vegetables."
+    ],
+    "nutrition": { "calories": 380, "protein": "34g", "carbs": "15g", "fat": "18g" }
+  },
+  {
+    "id": "palak-paneer",
+    "title": "Palak Paneer",
+    "cuisine": "Indian",
+    "prepTime": "15 min",
+    "cookTime": "30 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/palak-paneer/400/300",
+    "ingredients": [
+      "400g fresh spinach",
+      "250g paneer, cubed",
+      "1 onion, diced",
+      "2 tomatoes, chopped",
+      "3 cloves garlic, minced",
+      "1 tbsp ginger, grated",
+      "1 tsp cumin seeds",
+      "1 tsp garam masala",
+      "1/2 cup cream",
+      "2 tbsp ghee"
+    ],
+    "steps": [
+      "Blanch spinach in boiling water for 2 minutes, then transfer to ice water. Blend into a smooth puree.",
+      "Heat ghee in a pan. Add cumin seeds and let them splutter. Saute onion, garlic, and ginger until golden.",
+      "Add tomatoes and cook until softened. Stir in garam masala.",
+      "Pour in the spinach puree and simmer for 10 minutes.",
+      "Add paneer cubes and cream. Simmer for 5 minutes. Serve with naan or roti."
+    ],
+    "nutrition": { "calories": 340, "protein": "18g", "carbs": "12g", "fat": "24g" }
+  },
+  {
+    "id": "french-onion-soup",
+    "title": "French Onion Soup",
+    "cuisine": "French",
+    "prepTime": "15 min",
+    "cookTime": "60 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/french-onion-soup/400/300",
+    "ingredients": [
+      "6 large yellow onions, thinly sliced",
+      "4 tbsp butter",
+      "1 cup dry white wine",
+      "6 cups beef broth",
+      "4 slices crusty bread",
+      "200g Gruyere cheese, shredded",
+      "2 sprigs fresh thyme",
+      "1 bay leaf",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Melt butter in a heavy pot over medium-low heat. Add onions and cook slowly for 40 minutes, stirring occasionally, until deeply caramelized.",
+      "Deglaze with white wine, scraping up all the fond. Cook until wine is reduced by half.",
+      "Add beef broth, thyme, and bay leaf. Simmer for 20 minutes. Season with salt and pepper.",
+      "Ladle soup into oven-safe bowls. Top each with a bread slice and generous Gruyere.",
+      "Broil until cheese is bubbly and golden brown, about 3 minutes. Serve immediately."
+    ],
+    "nutrition": { "calories": 380, "protein": "18g", "carbs": "32g", "fat": "20g" }
+  },
+  {
+    "id": "bbq-pulled-pork",
+    "title": "BBQ Pulled Pork",
+    "cuisine": "American",
+    "prepTime": "15 min",
+    "cookTime": "240 min",
+    "servings": 8,
+    "image": "https://picsum.photos/seed/bbq-pulled-pork/400/300",
+    "ingredients": [
+      "2kg pork shoulder",
+      "2 tbsp smoked paprika",
+      "1 tbsp garlic powder",
+      "1 tbsp onion powder",
+      "1 tbsp brown sugar",
+      "1 cup apple cider vinegar",
+      "1.5 cups BBQ sauce",
+      "Salt and pepper",
+      "Brioche buns",
+      "Coleslaw for serving"
+    ],
+    "steps": [
+      "Mix paprika, garlic powder, onion powder, brown sugar, salt, and pepper. Rub all over the pork shoulder.",
+      "Place pork in a slow cooker with apple cider vinegar. Cook on low for 8 hours or until falling apart.",
+      "Shred the pork with two forks, discarding any fat. Mix shredded pork with BBQ sauce.",
+      "Pile the pulled pork onto toasted brioche buns and top with coleslaw."
+    ],
+    "nutrition": { "calories": 540, "protein": "38g", "carbs": "28g", "fat": "30g" }
+  },
+  {
+    "id": "risotto-ai-funghi",
+    "title": "Mushroom Risotto",
+    "cuisine": "Italian",
+    "prepTime": "10 min",
+    "cookTime": "35 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/risotto-ai-funghi/400/300",
+    "ingredients": [
+      "320g arborio rice",
+      "300g mixed mushrooms, sliced",
+      "1 liter chicken or vegetable broth, warm",
+      "1 cup dry white wine",
+      "1 shallot, finely diced",
+      "60g Parmigiano Reggiano, grated",
+      "3 tbsp butter",
+      "2 tbsp olive oil",
+      "Fresh parsley"
+    ],
+    "steps": [
+      "Heat broth and keep it warm on a low simmer. In a separate pan, saute mushrooms in olive oil until golden. Set aside.",
+      "In a heavy-bottomed pot, melt 1 tbsp butter and cook shallot until translucent.",
+      "Add rice and toast for 2 minutes, stirring constantly. Pour in wine and stir until absorbed.",
+      "Add warm broth one ladle at a time, stirring frequently. Wait until each addition is absorbed before adding more. Continue for 18-20 minutes.",
+      "When rice is creamy and al dente, stir in mushrooms, remaining butter, and Parmigiano. Cover and rest for 2 minutes.",
+      "Serve garnished with parsley and extra Parmigiano."
+    ],
+    "nutrition": { "calories": 460, "protein": "14g", "carbs": "62g", "fat": "16g" }
+  },
+  {
+    "id": "kitfo",
+    "title": "Kitfo",
+    "cuisine": "Ethiopian",
+    "prepTime": "15 min",
+    "cookTime": "5 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/kitfo/400/300",
+    "ingredients": [
+      "500g lean beef, freshly minced",
+      "4 tbsp niter kibbeh (spiced butter), warmed",
+      "2 tbsp mitmita spice blend",
+      "200g ayib (fresh Ethiopian cheese) or ricotta",
+      "200g gomen (collard greens), cooked",
+      "Injera for serving",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Warm the niter kibbeh in a pan until melted but not hot. Mix in the mitmita spice.",
+      "In a bowl, combine the minced beef with the spiced butter. Mix thoroughly until the meat is evenly coated.",
+      "For leb leb (lightly cooked) style, briefly warm the mixture in a pan for 2-3 minutes, stirring gently.",
+      "Serve on a platter with ayib and cooked gomen on the side, with injera for scooping."
+    ],
+    "nutrition": { "calories": 390, "protein": "32g", "carbs": "5g", "fat": "28g" }
+  },
+  {
+    "id": "som-tum",
+    "title": "Som Tum (Green Papaya Salad)",
+    "cuisine": "Thai",
+    "prepTime": "20 min",
+    "cookTime": "0 min",
+    "servings": 2,
+    "image": "https://picsum.photos/seed/som-tum/400/300",
+    "ingredients": [
+      "2 cups green papaya, shredded",
+      "6 cherry tomatoes, halved",
+      "1 cup long beans, cut into 1-inch pieces",
+      "3 Thai bird chiles",
+      "3 cloves garlic",
+      "2 tbsp dried shrimp",
+      "2 tbsp roasted peanuts",
+      "2 tbsp fish sauce",
+      "2 tbsp lime juice",
+      "1 tbsp palm sugar"
+    ],
+    "steps": [
+      "In a large mortar, pound garlic and chiles into a rough paste.",
+      "Add long beans and bruise lightly. Add dried shrimp and peanuts, pounding gently.",
+      "Add shredded papaya and tomatoes. Lightly pound and toss to bruise the ingredients.",
+      "Season with fish sauce, lime juice, and palm sugar. Toss to combine.",
+      "Taste and adjust the balance of sour, salty, sweet, and spicy. Serve immediately with sticky rice."
+    ],
+    "nutrition": { "calories": 180, "protein": "10g", "carbs": "22g", "fat": "7g" }
+  },
+  {
+    "id": "churros-con-chocolate",
+    "title": "Churros con Chocolate",
+    "cuisine": "Mexican",
+    "prepTime": "15 min",
+    "cookTime": "20 min",
+    "servings": 6,
+    "image": "https://picsum.photos/seed/churros-con-chocolate/400/300",
+    "ingredients": [
+      "1 cup water",
+      "2 tbsp sugar plus extra for coating",
+      "1/2 tsp salt",
+      "2 tbsp vegetable oil",
+      "1 cup all-purpose flour",
+      "Oil for frying",
+      "1 tsp cinnamon",
+      "200g dark chocolate",
+      "1/2 cup heavy cream"
+    ],
+    "steps": [
+      "Bring water, 2 tbsp sugar, salt, and vegetable oil to a boil. Remove from heat and stir in flour until a smooth dough forms.",
+      "Transfer dough to a piping bag fitted with a large star tip.",
+      "Heat frying oil to 375F. Pipe 6-inch lengths of dough into the oil, cutting with scissors. Fry until golden, about 4 minutes, turning once.",
+      "Drain on paper towels and immediately roll in cinnamon sugar.",
+      "For the chocolate sauce, heat cream until simmering, pour over chopped chocolate, and stir until smooth.",
+      "Serve churros warm with the chocolate dipping sauce."
+    ],
+    "nutrition": { "calories": 320, "protein": "5g", "carbs": "42g", "fat": "16g" }
+  },
+  {
+    "id": "gyoza",
+    "title": "Pork Gyoza",
+    "cuisine": "Japanese",
+    "prepTime": "30 min",
+    "cookTime": "10 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/gyoza/400/300",
+    "ingredients": [
+      "300g ground pork",
+      "2 cups napa cabbage, finely minced and squeezed dry",
+      "3 green onions, finely chopped",
+      "2 cloves garlic, minced",
+      "1 tbsp ginger, grated",
+      "1 tbsp soy sauce",
+      "1 tsp sesame oil",
+      "40 gyoza wrappers",
+      "Rice vinegar and chili oil for dipping"
+    ],
+    "steps": [
+      "Mix pork, cabbage, green onions, garlic, ginger, soy sauce, and sesame oil in a bowl until well combined.",
+      "Place a tablespoon of filling in the center of each wrapper. Wet the edges with water, fold in half, and pleat to seal.",
+      "Heat oil in a non-stick skillet over medium-high heat. Place gyoza flat-side down and cook for 2 minutes until bottoms are golden.",
+      "Add 1/4 cup water, cover immediately, and steam for 5 minutes until wrappers are translucent.",
+      "Remove lid and cook for 1 more minute to re-crisp the bottoms. Serve with soy-vinegar dipping sauce."
+    ],
+    "nutrition": { "calories": 350, "protein": "20g", "carbs": "38g", "fat": "12g" }
+  },
+  {
+    "id": "chana-masala",
+    "title": "Chana Masala",
+    "cuisine": "Indian",
+    "prepTime": "10 min",
+    "cookTime": "35 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/chana-masala/400/300",
+    "ingredients": [
+      "2 cans (400g each) chickpeas, drained",
+      "1 can (400ml) crushed tomatoes",
+      "1 large onion, finely diced",
+      "3 cloves garlic, minced",
+      "1 tbsp ginger, grated",
+      "2 tsp cumin",
+      "2 tsp coriander",
+      "1 tsp turmeric",
+      "1 tsp chili powder",
+      "Fresh cilantro and lemon"
+    ],
+    "steps": [
+      "Heat oil in a pan and cook onion until deeply golden, about 10 minutes.",
+      "Add garlic, ginger, and all spices. Cook for 2 minutes until very fragrant.",
+      "Add crushed tomatoes and simmer for 10 minutes until thickened.",
+      "Add chickpeas and 1/2 cup water. Simmer for 15 minutes, mashing a few chickpeas to thicken the sauce.",
+      "Finish with a squeeze of lemon juice and fresh cilantro. Serve with basmati rice or naan."
+    ],
+    "nutrition": { "calories": 280, "protein": "14g", "carbs": "42g", "fat": "6g" }
+  },
+  {
+    "id": "quiche-lorraine",
+    "title": "Quiche Lorraine",
+    "cuisine": "French",
+    "prepTime": "20 min",
+    "cookTime": "45 min",
+    "servings": 6,
+    "image": "https://picsum.photos/seed/quiche-lorraine/400/300",
+    "ingredients": [
+      "1 pre-made pie crust",
+      "200g thick-cut bacon, diced",
+      "150g Gruyere cheese, shredded",
+      "4 large eggs",
+      "1.5 cups heavy cream",
+      "1/2 cup whole milk",
+      "1 small onion, thinly sliced",
+      "Fresh nutmeg",
+      "Salt and pepper"
+    ],
+    "steps": [
+      "Preheat oven to 375F. Fit pie crust into a tart pan and blind bake with pie weights for 15 minutes.",
+      "Cook bacon until crispy. Saute onion in the bacon fat until softened.",
+      "Spread bacon, onion, and Gruyere evenly in the pre-baked crust.",
+      "Whisk eggs, cream, milk, nutmeg, salt, and pepper. Pour into the crust.",
+      "Bake for 35-40 minutes until set and golden on top. Let rest for 10 minutes before slicing."
+    ],
+    "nutrition": { "calories": 420, "protein": "18g", "carbs": "22g", "fat": "30g" }
+  },
+  {
+    "id": "nashville-hot-chicken",
+    "title": "Nashville Hot Chicken",
+    "cuisine": "American",
+    "prepTime": "30 min",
+    "cookTime": "15 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/nashville-hot-chicken/400/300",
+    "ingredients": [
+      "8 chicken tenders",
+      "2 cups buttermilk",
+      "2 cups flour",
+      "3 tbsp cayenne pepper",
+      "1 tbsp brown sugar",
+      "1 tbsp paprika",
+      "1 tsp garlic powder",
+      "Oil for frying",
+      "Pickle slices",
+      "White bread slices"
+    ],
+    "steps": [
+      "Soak chicken in buttermilk for at least 2 hours (overnight is best).",
+      "Mix flour with 1 tbsp cayenne, paprika, garlic powder, salt, and pepper.",
+      "Dredge chicken in the flour mixture, shaking off excess. Let rest on a rack for 10 minutes.",
+      "Fry at 350F for 6-7 minutes per side until golden and cooked through (internal temp 165F).",
+      "Mix remaining cayenne, brown sugar, and 1/4 cup of the frying oil to make the hot paste. Brush generously over the fried chicken.",
+      "Serve on white bread with pickle slices."
+    ],
+    "nutrition": { "calories": 510, "protein": "32g", "carbs": "38g", "fat": "24g" }
+  },
+  {
+    "id": "tiramisu",
+    "title": "Tiramisu",
+    "cuisine": "Italian",
+    "prepTime": "30 min",
+    "cookTime": "0 min",
+    "servings": 8,
+    "image": "https://picsum.photos/seed/tiramisu/400/300",
+    "ingredients": [
+      "500g mascarpone cheese",
+      "4 egg yolks",
+      "100g sugar",
+      "300ml strong espresso, cooled",
+      "2 tbsp Marsala wine or coffee liqueur",
+      "200g ladyfinger biscuits (savoiardi)",
+      "Unsweetened cocoa powder",
+      "Dark chocolate shavings"
+    ],
+    "steps": [
+      "Whisk egg yolks and sugar until thick and pale, about 5 minutes with an electric mixer.",
+      "Gently fold in mascarpone until smooth and creamy. Be careful not to deflate the mixture.",
+      "Mix espresso with Marsala wine. Quickly dip each ladyfinger into the coffee mixture (do not soak).",
+      "Layer dipped ladyfingers in a dish, then spread half the mascarpone cream. Repeat layers.",
+      "Dust the top generously with cocoa powder. Refrigerate for at least 4 hours, ideally overnight.",
+      "Top with chocolate shavings before serving."
+    ],
+    "nutrition": { "calories": 380, "protein": "8g", "carbs": "35g", "fat": "24g" }
+  },
+  {
+    "id": "shiro-wot",
+    "title": "Shiro Wot",
+    "cuisine": "Ethiopian",
+    "prepTime": "10 min",
+    "cookTime": "30 min",
+    "servings": 4,
+    "image": "https://picsum.photos/seed/shiro-wot/400/300",
+    "ingredients": [
+      "1 cup shiro powder (roasted chickpea flour)",
+      "2 large onions, finely diced",
+      "3 tbsp oil",
+      "3 cloves garlic, minced",
+      "1 tbsp ginger, grated",
+      "2 tbsp tomato paste",
+      "1 tsp turmeric",
+      "Salt to taste",
+      "Injera for serving"
+    ],
+    "steps": [
+      "Cook onions in oil over medium heat until softened and translucent, about 10 minutes.",
+      "Add garlic, ginger, tomato paste, and turmeric. Cook for 3 minutes.",
+      "Gradually whisk in 3 cups of water. Bring to a simmer.",
+      "Slowly sprinkle in shiro powder while whisking constantly to prevent lumps. Simmer for 15 minutes, stirring often, until thick and creamy.",
+      "Season with salt. Serve with injera."
+    ],
+    "nutrition": { "calories": 250, "protein": "12g", "carbs": "34g", "fat": "8g" }
+  }
+]
